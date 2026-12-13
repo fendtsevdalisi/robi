@@ -1,0 +1,17 @@
+{
+  "name": "Robi ile İngilizce",
+  "short_name": "Robi",
+  "description": "Çocuklar için sesli ve animasyonlu İngilizce öğrenme oyunu",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#bde7ff",
+  "theme_color": "#4cc9f0",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
